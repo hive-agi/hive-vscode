@@ -1,7 +1,13 @@
 # hive-vscode
 
+<!-- hive-badges -->
+
 [![Clojars Project](https://img.shields.io/clojars/v/io.github.hive-agi/hive-vscode.svg)](https://clojars.org/io.github.hive-agi/hive-vscode)
+[![cljdoc](https://cljdoc.org/badge/io.github.hive-agi/hive-vscode)](https://cljdoc.org/d/io.github.hive-agi/hive-vscode/CURRENT)
 [![release](https://github.com/hive-agi/hive-vscode/actions/workflows/release.yml/badge.svg)](https://github.com/hive-agi/hive-vscode/actions/workflows/release.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
+
+<!-- /hive-badges -->
 
 VS Code as a hive vessel. Addons describe UI once, as
 [hive-vessel](https://github.com/hive-agi/hive-vessel) ops; `hive-vscode`
